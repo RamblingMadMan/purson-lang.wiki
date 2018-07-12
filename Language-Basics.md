@@ -17,13 +17,15 @@ Functions are first-class citizens in Purson and as such can be defined anywhere
 Functions are defined like so:
 
 ```
-fn f() => 0;
+fn f(x) => x * x;
 ```
 
-Or with parameters:
+Or in imperative style:
 
 ```
-fn g(x) => x * x;
+fn f(x){
+    return x * x;
+}
 ```
 
 Or we can declare a function (without a definition) by omitting the function body:
