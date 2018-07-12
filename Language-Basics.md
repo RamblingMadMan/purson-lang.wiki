@@ -36,7 +36,7 @@ fn h();
 
 # Pattern Matching
 
-Pattern matching can be done in 2 ways, parameter matching or with a `match` clause.
+Pattern matching can be done in 2 ways, parameter matching or with a `match` statement.
 
 A parameter match:
 
@@ -46,7 +46,7 @@ fn pow(x, 1) => x;
 fn pow(x, 0) => 1;
 ```
 
-A clause:
+A `match` statement:
 ```
 fn fib(x) => match(x){
     1 => 1,
