@@ -1,1 +1,1 @@
-Welcome to the purson-lang wiki!
+Here will be brief info about the language and compiler/library.
