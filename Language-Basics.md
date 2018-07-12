@@ -52,7 +52,7 @@ fn fib(x){
     return match(x){
         1 => 1,
         0 => 0,
-        _ => fib(x-1) + fib(x-2);
-    }
+        _ => fib(x-1) + fib(x-2)
+    };
 }
 ```
