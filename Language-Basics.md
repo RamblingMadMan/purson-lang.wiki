@@ -48,11 +48,9 @@ fn pow(x, 0) => 1;
 
 A clause:
 ```
-fn fib(x){
-    return match(x){
+fn fib(x) => match(x){
         1 => 1,
         0 => 0,
         _ => fib(x-1) + fib(x-2)
     };
-}
 ```
