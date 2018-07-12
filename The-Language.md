@@ -1,1 +1,0 @@
-Here will be general info about the language.
