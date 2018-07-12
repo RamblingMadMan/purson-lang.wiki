@@ -33,3 +33,26 @@ Or we can declare a function (without a definition) by omitting the function bod
 ```
 fn h();
 ```
+
+# Pattern Matching
+
+Pattern matching can be done in 2 ways, parameter matching or with a `match` clause.
+
+A parameter match:
+
+```
+fn pow(x, n) => x * pow(x, n - 1);
+fn pow(x, 1) => x;
+fn pow(x, 0) => 1;
+```
+
+A clause:
+```
+fn fib(x){
+    return match(x){
+        1 => 1,
+        0 => 0,
+        _ => fib(x-1) + fib(x-2);
+    }
+}
+```
