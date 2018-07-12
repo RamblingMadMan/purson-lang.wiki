@@ -20,7 +20,7 @@ Functions are defined like so:
 fn f(x) => x * x;
 ```
 
-Or in imperative style:
+Or in procedural style:
 
 ```
 fn f(x){
