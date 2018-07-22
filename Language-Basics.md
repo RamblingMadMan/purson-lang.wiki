@@ -25,7 +25,7 @@ Or in procedural style:
 
 ```
 fn f(x){
-    return x * x;
+    return x^2 + 1;
 }
 ```
 
