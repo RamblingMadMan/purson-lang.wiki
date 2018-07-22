@@ -18,7 +18,7 @@ Functions are first-class citizens in Purson and as such can be defined anywhere
 Functions are defined like so:
 
 ```
-fn f(x) => x * x;
+fn f(x) => x^2 + 1; // x squared plus 1
 ```
 
 Or in procedural style:
