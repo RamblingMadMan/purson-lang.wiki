@@ -8,8 +8,9 @@ var x = 0;
 or for uninitialized variables:
 
 ```
-var x: int;
+var x: Natural;
 ```
+Where a type is necessary.
 
 # Functions
 Functions are first-class citizens in Purson and as such can be defined anywhere (must be defined, not just a declaration) and declared at global scope.
