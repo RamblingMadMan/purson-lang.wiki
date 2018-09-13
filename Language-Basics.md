@@ -45,6 +45,11 @@ Or we can declare a function (without a definition) by omitting the function bod
 fn h();
 ```
 
+A fully typed function declaration looks like this:
+```
+fn f(x: Numeric) -> Numeric;
+```
+
 # Pattern Matching
 
 Pattern matching can be done in 2 ways, parameter matching or with a `match` statement.
