@@ -11,16 +11,23 @@ These types are abstract and will be replaced with sized types by the compiler.
 # Variables
 Variables can be declared at any scope and have the following syntax:
 
+#### Mutable
 ```
 var x = 0;
 ```
 
-or for uninitialized variables:
+#### Immutable
+```
+let x = 0;
+```
+
+#### Uninitialized Mutable:
 
 ```
 var x: Natural;
 ```
-Where a type is necessary.
+
+Where a type is _required_.
 
 # Functions
 Functions are first-class citizens in Purson and as such can be defined anywhere (must be defined, not just a declaration) and declared at global scope.
