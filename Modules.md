@@ -1,16 +1,11 @@
-Modules are defined by their directory structure. Module names correspond to directories.
+Modules are compiled Purson. Module names correspond to their source name.
   
-An example module would have a structure like so:
-```
-\ MyModule
-    main.pur
-```
-If `main.pur` contained:
+An example module `MyModule.pur` with the contents:
 ```
 export fn sq(x) => x^2;
 ```
 
-Then to use the module, in another module we would write:
+Could be used in another module like this:
 ```
 let MyModule = import("MyModule");
 
