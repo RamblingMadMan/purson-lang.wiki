@@ -1,3 +1,13 @@
+# Basic Types
+The basic types available are
+- `Numeric`
+- `Natural`
+- `Integer`
+- `Rational`
+- `Real`
+
+These types are abstract and will be replaced with sized types by the compiler.
+
 # Variables
 Variables can be declared at any scope and have the following syntax:
 
