@@ -1,4 +1,4 @@
-Modules are an archive of compiled Purson sources. Module names correspond to their source name.
+Modules are an archive of compiled Purson sources. Modules always have one main source file .
 
 # Creating Modules
 Just invoke the compiler with the module output type.
