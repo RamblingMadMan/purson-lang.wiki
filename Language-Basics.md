@@ -1,5 +1,6 @@
 # Basic Types
 The basic types available are
+- `String`
 - `Numeric`
 - `Natural`
 - `Integer`
