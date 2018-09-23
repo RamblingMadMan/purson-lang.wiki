@@ -9,3 +9,5 @@ mingw-w64-x86_64-icu icu-devel mingw-w64-x86_64-boost \
 mingw-w64-x86_64-readline libreadline-devel \
 mingw-w64-x86_64-llvm mingw-w64-x86_64-qt5
 ```
+
+Then follow the generic build instructions in the README.
