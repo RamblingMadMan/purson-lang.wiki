@@ -6,5 +6,6 @@ Run `msys2` and get the required packages:
 pacman -Sy git make cmake mingw-w64-x86_64-toolchain \
 mingw-w64-x86_64-gmp mingw-w64-x86_64-mpfr gmp-devel mpfr-devel \
 mingw-w64-x86_64-icu icu-devel mingw-w64-x86_64-boost \
+mingw-w64-x86_64-readline libreadline-devel \
 mingw-w64-x86_64-llvm mingw-w64-x86_64-qt5
 ```
