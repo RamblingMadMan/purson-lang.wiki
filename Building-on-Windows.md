@@ -3,5 +3,5 @@ https://www.msys2.org/
   
 Run `msys2` and get the required packages:
 ```bash
-pacman -Sy git make cmake mingw-w64-x86_64-toolchain mingw-w64-x86_64-qt5
+pacman -Sy git make cmake mingw-w64-x86_64-toolchain mingw-w64-x86_64-boost mingw-w64-x86_64-llvm mingw-w64-x86_64-qt5
 ```
