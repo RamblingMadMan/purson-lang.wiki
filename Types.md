@@ -60,8 +60,43 @@ Any integer or number with a decimal place. Rationals ca
 These types are abstract and will be replaced with machine types by the compiler.
 
 # Composite Types
-- `Array`
-- `Vector`
-- `Map`
 
-These types take parameters, like a function.
+These types take parameters, like type-functions.
+
+## `Array(elementType: Type)`
+
+Used with `Natural` indices to get elements from storage.
+
+__See__
+```
+len(array: Array) -> Natural;
+elementType(array: Array) -> Type;
+```
+
+__E.g.__
+```
+fn printRandomName(names){
+    let idx = Math.random(0, len(names) - 1);
+    let name = names[idx];
+    IO.outputf("a[{}] = {}\n", idx, name);
+}
+
+printRandomName(['John', 'Jessie', 'Jane', 'Julia']);
+```
+
+## `Vector(elementType: Type, numElements: Natural)`
+
+__See__
+```
+len(vec: Vector) -> Natural;
+elementType(vec: Vector) -> Type;
+```
+
+## `Map(keyType: Type, valueType: Type)`
+
+__See__
+```
+len(map: Map) -> Natural;
+keyType(map: Map) -> Type;
+valueType(map: Map) -> Type;
+```
