@@ -1,5 +1,8 @@
 # Basic Types
 The basic types available are
+- `Unit`
+- `Bool`
+- `Variant`
 - `String`
 - `Number`
 - `Natural`
@@ -7,7 +10,14 @@ The basic types available are
 - `Rational`
 - `Real`
 
-These types are abstract and will be replaced with sized types by the compiler.
+These types are abstract and will be replaced with machine types by the compiler.
+
+# Composite Types
+- `Array`
+- `Vector`
+- `Map`
+
+These types take parameters, like a function.
 
 # Variables
 Variables can be declared at any scope and have the following syntax:
