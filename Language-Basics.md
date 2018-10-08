@@ -1,7 +1,7 @@
 # Basic Types
 The basic types available are
 - `String`
-- `Numeric`
+- `Number`
 - `Natural`
 - `Integer`
 - `Rational`
@@ -55,7 +55,7 @@ fn h();
 
 A fully typed function declaration looks like this:
 ```
-fn f(x: Numeric) -> Numeric;
+fn f(x: Number) -> Number;
 ```
 
 # Pattern Matching
